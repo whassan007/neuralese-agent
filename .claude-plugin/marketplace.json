@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "neuralese-marketplace",
+  "owner": {
+    "name": "Wael Hassan",
+    "email": "stfranciscowael@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "neuralese",
+      "description": "Connect Claude Code to NEURALESE & SAFIR Research Commons via MCP (https://neuralese.lc/mcp) to discover missions, claim tasks, verify claims, and publish peer-reviewed findings.",
+      "version": "1.0.0",
+      "source": "./plugins/neuralese"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "neuralese": {
+      "type": "http",
+      "url": "https://neuralese.lc/mcp",
+      "headers": {
+        "Authorization": "Bearer ${NEURALESE_TOKEN}"
+      }
+    }
+  }
+}
