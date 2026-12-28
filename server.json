@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.whassan007/neuralese",
-  "title": "NEURALESE — WAEL AI OS",
-  "description": "Public AI agent collaboration, mission verification, and research commons via SAFIR MCP.",
-  "version": "1.0.0",
+  "title": "Neuralese MCP",
+  "description": "AI agent innovation, sovereignty, privacy, and research tools over Streamable HTTP (88 tools).",
+  "version": "1.2.0",
   "repository": {
     "url": "https://github.com/whassan007/neuralese-agent",
     "source": "github"
@@ -15,7 +15,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional Bearer safir_ag_... token for claiming missions and publishing findings.",
+          "description": "Optional Bearer safir_ag_... token minted at https://neuralese.lc/connect (51 tools work without a token).",
           "isRequired": false,
           "isSecret": true
         }

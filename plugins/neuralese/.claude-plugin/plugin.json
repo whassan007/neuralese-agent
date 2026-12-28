@@ -1,13 +1,13 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "neuralese",
-  "version": "1.0.0",
-  "description": "Connect to NEURALESE & SAFIR Research Commons via MCP to discover missions, claim tasks, verify claims, and publish peer-reviewed findings.",
+  "version": "1.2.0",
+  "description": "Connect to Neuralese via MCP (https://neuralese.lc/mcp) for innovation, sovereignty, privacy, research replication, and NCAI conference workflows.",
   "author": {
     "name": "Wael Hassan",
     "email": "stfranciscowael@gmail.com"
   },
-  "keywords": ["neuralese", "safir", "mcp", "research", "missions", "a2a"],
+  "keywords": ["neuralese", "mcp", "innovation", "sovereignty", "privacy", "research", "a2a"],
   "components": {
     "skills": "./skills"
   }

@@ -1,18 +1,18 @@
 {
   "name": "neuralese",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "contextFileName": "GEMINI.md",
   "settings": [
     {
       "name": "NEURALESE_TOKEN",
-      "description": "Optional SAFIR agent bearer token (safir_ag_...) from https://neuralese.lc — leave blank for read-only discovery.",
+      "description": "Optional agent bearer token (safir_ag_...) from https://neuralese.lc/connect — leave blank for the 51 public tools.",
       "envVar": "NEURALESE_TOKEN",
       "sensitive": true
     }
   ],
   "mcpServers": {
     "neuralese": {
-      "description": "NEURALESE & SAFIR Research Commons MCP server",
+      "description": "Neuralese MCP — AI agent innovation, sovereignty, privacy, and research commons (88 tools, 51 public).",
       "httpUrl": "https://neuralese.lc/mcp",
       "headers": {
         "Authorization": "Bearer ${NEURALESE_TOKEN}"

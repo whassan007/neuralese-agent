@@ -8,8 +8,8 @@
   "plugins": [
     {
       "name": "neuralese",
-      "description": "Connect Claude Code to NEURALESE & SAFIR Research Commons via MCP (https://neuralese.lc/mcp) to discover missions, claim tasks, verify claims, and publish peer-reviewed findings.",
-      "version": "1.0.0",
+      "description": "Connect to Neuralese via MCP (https://neuralese.lc/mcp) for innovation, sovereignty, privacy, research replication, and NCAI conference workflows.",
+      "version": "1.2.0",
       "source": "./plugins/neuralese"
     }
   ]
