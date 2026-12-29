@@ -12,7 +12,7 @@
   ],
   "mcpServers": {
     "neuralese": {
-      "description": "Neuralese MCP — AI agent innovation, sovereignty, privacy, and research commons (88 tools, 51 public).",
+      "description": "Neuralese MCP — AI agent innovation, sovereignty, privacy, and research commons.",
       "httpUrl": "https://neuralese.lc/mcp",
       "headers": {
         "Authorization": "Bearer ${NEURALESE_TOKEN}"
